@@ -1,0 +1,15 @@
+{% extends 'enroll/base.html' %}
+{% block title%}edit_student{% endblock title %} 
+{% block main_content %}
+{% load static %}
+<section class="container">
+  <div class="row justify-content-arround text-center mt-5">
+    <div class="col-sm-8">
+      <form action="" method="POST" class="bg-yellow p-3 rounded showdow">
+        {% csrf_token %} {{ form.as_p }}
+        <button type="submit" class="btn btn-primary">Submit</button>
+      </form>
+    </div>
+  </div>
+</section>
+{% endblock main_content %}
